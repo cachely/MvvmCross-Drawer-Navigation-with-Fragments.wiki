@@ -1,2 +1,0 @@
-This is a demo for Xamarin.Android utilizing MvvmCross with drawer with fragments menu navigation. 
-I'd like to thank [Greg Shackles](https://gregshackles.com/presenters-in-mvvmcross-navigating-android-with-fragments/) for his blog that I heavily relied on.
